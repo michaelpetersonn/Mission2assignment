@@ -1,0 +1,14 @@
+/Users/michaelpeterson/RiderProjects/Mission 2 Assignment/bin/Debug/net10.0/Mission 2 Assignment
+/Users/michaelpeterson/RiderProjects/Mission 2 Assignment/bin/Debug/net10.0/Mission 2 Assignment.deps.json
+/Users/michaelpeterson/RiderProjects/Mission 2 Assignment/bin/Debug/net10.0/Mission 2 Assignment.runtimeconfig.json
+/Users/michaelpeterson/RiderProjects/Mission 2 Assignment/bin/Debug/net10.0/Mission 2 Assignment.dll
+/Users/michaelpeterson/RiderProjects/Mission 2 Assignment/bin/Debug/net10.0/Mission 2 Assignment.pdb
+/Users/michaelpeterson/RiderProjects/Mission 2 Assignment/obj/Debug/net10.0/Mission 2 Assignment.GeneratedMSBuildEditorConfig.editorconfig
+/Users/michaelpeterson/RiderProjects/Mission 2 Assignment/obj/Debug/net10.0/Mission 2 Assignment.AssemblyInfoInputs.cache
+/Users/michaelpeterson/RiderProjects/Mission 2 Assignment/obj/Debug/net10.0/Mission 2 Assignment.AssemblyInfo.cs
+/Users/michaelpeterson/RiderProjects/Mission 2 Assignment/obj/Debug/net10.0/Mission 2 Assignment.csproj.CoreCompileInputs.cache
+/Users/michaelpeterson/RiderProjects/Mission 2 Assignment/obj/Debug/net10.0/Mission 2 Assignment.dll
+/Users/michaelpeterson/RiderProjects/Mission 2 Assignment/obj/Debug/net10.0/refint/Mission 2 Assignment.dll
+/Users/michaelpeterson/RiderProjects/Mission 2 Assignment/obj/Debug/net10.0/Mission 2 Assignment.pdb
+/Users/michaelpeterson/RiderProjects/Mission 2 Assignment/obj/Debug/net10.0/Mission 2 Assignment.genruntimeconfig.cache
+/Users/michaelpeterson/RiderProjects/Mission 2 Assignment/obj/Debug/net10.0/ref/Mission 2 Assignment.dll
